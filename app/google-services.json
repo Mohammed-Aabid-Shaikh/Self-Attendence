@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "405679067143",
+    "firebase_url": "https://self-attendance-fe616-default-rtdb.firebaseio.com",
+    "project_id": "self-attendance-fe616",
+    "storage_bucket": "self-attendance-fe616.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405679067143:android:46bdb98900938087fd5aa2",
+        "android_client_info": {
+          "package_name": "com.aabid.selfattendance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "405679067143-8jppqbq55llejhclp9p3h4diudd1eoe5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aabid.selfattendance",
+            "certificate_hash": "7910138ca4ccd69dbe3d087f9724b8f639105198"
+          }
+        },
+        {
+          "client_id": "405679067143-f7hts240u4voekhf17dt4jgoso2pad1j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiBkfIbX975w6qvpbC_MLhvZYDV_CPMB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "405679067143-f7hts240u4voekhf17dt4jgoso2pad1j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

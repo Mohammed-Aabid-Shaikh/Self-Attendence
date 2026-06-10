@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <!-- Section: Features -->
+    <group android:checkableBehavior="single">
+        <item
+            android:title="Features">
+            <menu>
+                <item
+                    android:id="@+id/nav_quick_attendance"
+                    android:icon="@drawable/quick_attendance"
+                    android:title="Quick Attendance" />
+
+                <item
+                    android:id="@+id/nav_search_attendance"
+                    android:icon="@drawable/search"
+                    android:title="Search Attendance" />
+
+                <item
+                    android:id="@+id/nav_backup_restore"
+                    android:icon="@drawable/backup"
+                    android:title="Backup/Restore" />
+
+                <item
+                    android:id="@+id/nav_reports"
+                    android:icon="@drawable/report"
+                    android:title="Reports (PDF/EXCEL)" />
+            </menu>
+        </item>
+    </group>
+
+    <!-- Section: More -->
+    <item
+        android:title="More">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/setting"
+                android:title="Settings" />
+
+            <item
+                android:id="@+id/nav_feedback"
+                android:icon="@drawable/mail"
+                android:title="Send Feedback" />
+        </menu>
+    </item>
+
+</menu>

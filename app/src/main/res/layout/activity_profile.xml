@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F0F2F5"
+    android:layout_marginTop="20dp"
+    tools:context=".ProfileActivity">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:theme="@style/Theme.SelfAttendance.AppBarOverlay">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar_profile"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/white"
+            app:title="Profile"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:titleTextColor="@android:color/black"/>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Profile Header -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:background="@drawable/grabient_bg"
+                android:padding="20dp">
+
+                <ImageView
+                    android:id="@+id/iv_profile_picture"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_centerHorizontal="true"
+                    android:background="@drawable/percentage_circle_background"
+                    android:padding="10dp"
+                    android:src="@drawable/profile_pic" />
+
+                <TextView
+                    android:id="@+id/tv_user_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/iv_profile_picture"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="16dp"
+                    android:text="User Name"
+                    android:textColor="@android:color/white"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_user_email"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_user_name"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="4dp"
+                    android:text="aabid.khan@example.com"
+                    android:textColor="@android:color/white"
+                    android:textSize="16sp" />
+
+            </RelativeLayout>
+
+            <!-- Profile Options -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:background="@drawable/profile_option_item_background"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <!-- Edit Profile -->
+                <include layout="@layout/item_profile_option" android:id="@+id/option_edit_profile"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" />
+                <!-- Change Password -->
+                <include layout="@layout/item_profile_option" android:id="@+id/option_change_password"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" />
+                <!-- App Settings -->
+                <include layout="@layout/item_profile_option" android:id="@+id/option_app_settings"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" />
+                <!-- Help & Support -->
+                <include layout="@layout/item_profile_option" android:id="@+id/option_help"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" />
+                <!-- Privacy Policy -->
+                <include layout="@layout/item_profile_option" android:id="@+id/option_privacy"/>
+
+            </LinearLayout>
+
+            <!-- Logout Button -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_logout"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/white_button_background"
+                android:text="Logout"
+                android:drawableEnd="@drawable/ic_logout"
+                android:drawablePadding="12sp"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:textAlignment="textStart"
+                android:textColor="@color/red"
+                android:drawableTint="@color/red"
+                android:textAllCaps="false"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
+

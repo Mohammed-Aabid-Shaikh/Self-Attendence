@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_present"
+        android:title="Present"
+        android:icon="@drawable/ic_present"/>
+
+    <item
+        android:id="@+id/menu_absent"
+        android:title="Absent"
+        android:icon="@drawable/ic_absent"/>
+
+    <item
+        android:id="@+id/menu_rename"
+        android:title="Rename"
+        android:icon="@drawable/ic_rename"/>
+
+    <item
+        android:id="@+id/menu_reset"
+        android:title="Reset"
+        android:icon="@drawable/ic_reset"/>
+
+    <item
+        android:id="@+id/menu_delete"
+        android:title="Delete"
+        android:icon="@drawable/ic_delete"/>
+
+</menu>

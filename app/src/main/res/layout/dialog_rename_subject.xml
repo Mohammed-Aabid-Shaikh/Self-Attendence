@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/dialog_background"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/dialogTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rename"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:drawablePadding="8dp"
+        android:layout_gravity="center_horizontal"
+        android:drawableLeft="@drawable/ic_rename"
+        android:textColor="@android:color/black" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter new name :"
+        android:layout_marginTop="12dp"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/editNewName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Subject name"
+        android:inputType="textPersonName"
+        android:layout_marginTop="6dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="18dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CANCEL"
+            android:textColor="@color/white"
+            android:drawableStart="@drawable/ic_cancel"
+            android:drawableTint="#F57C00"
+            android:paddingHorizontal="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/button_background_rename_orange"
+            android:textAllCaps="true"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRename"
+            android:layout_width="wrap_content"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"
+            android:text="RENAME"
+            android:paddingHorizontal="15dp"
+            android:drawablePadding="5dp"
+            android:drawableStart="@drawable/ic_rename"
+            android:background="@drawable/button_background_rename_orange"
+            android:textAllCaps="true"/>
+    </LinearLayout>
+
+</LinearLayout>
